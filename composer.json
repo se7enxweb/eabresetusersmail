@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/eabresetusersmail",
+    "description": "CLI script to reset email address of all eZ Publish users Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/eabresetusersmail",
+    "authors": [
+        {
+            "name": "eab-dev",
+            "homepage": "https://github.com/eab-dev",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/eabresetusersmail/issues",
+        "source": "https://github.com/se7enxweb/eabresetusersmail"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "community" },
+        "installer-name": "eabresetusersmail",
+        "exponential-extension-name": "eabresetusersmail",
+        "ezpublish-legacy-extension-name": "eabresetusersmail"
+    }
+}

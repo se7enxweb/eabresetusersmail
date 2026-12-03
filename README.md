@@ -64,3 +64,5 @@ to `settings/override/resetusersmail.ini.append.php` and edit it.
 3. To reset a user's password, run:
 
         php extension/eabresetusersmail/scripts/reset_password.php --user=username --password=newpassword
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
